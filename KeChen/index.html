@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NebuCraft Courses — Learning Journey</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./style.css" />
+    <script defer src="./motion.js"></script>
+    <script defer src="./i18n.js"></script>
+  </head>
+  <body>
+    <div class="ambient" aria-hidden="true">
+      <div class="orb orb-a"></div>
+      <div class="orb orb-b"></div>
+    </div>
+
+    <header class="header">
+      <div class="header-inner">
+        <a href="../首页.html" class="logo">
+          <svg class="logo-icon" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+            <rect width="36" height="36" rx="10" fill="#6f4ef6" />
+            <circle cx="14" cy="16" r="3" fill="white" />
+            <circle cx="22" cy="16" r="3" fill="white" />
+            <path d="M12 22c2 4 10 4 12 0" stroke="white" stroke-width="2" stroke-linecap="round" />
+            <path d="M18 8l2 4h-4l2-4z" fill="#c4b5fd" />
+          </svg>
+          NebuCraft
+        </a>
+
+        <nav class="nav">
+          <a href="../首页.html#explore" data-i18n="navExplore">Explore</a>
+          <a href="../Nebu-AI/index.html" data-i18n="navNebuAi">Nebu AI</a>
+          <a href="./index.html" class="active" data-i18n="navAcademy">Academy</a>
+          <a href="../Guanyu/index.html" data-i18n="navAbout">About</a>
+        </nav>
+
+        <div class="header-actions">
+          <div class="lang-switch" id="langSwitch" role="group" data-i18n-aria="langSwitch">
+            <button type="button" class="lang-opt active" data-lang="en" aria-pressed="true">EN</button>
+            <span class="lang-sep" aria-hidden="true"></span>
+            <button type="button" class="lang-opt" data-lang="zh" aria-pressed="false">中文</button>
+          </div>
+          <a href="#" class="btn-primary" data-i18n="navGetStarted">Get Started</a>
+        </div>
+
+        <button type="button" class="menu-btn" id="menuBtn" data-i18n-aria="menu">
+          <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+
+      <nav class="mobile-nav" id="mobileNav">
+        <div class="lang-switch lang-switch--mobile" role="group" data-i18n-aria="langSwitch">
+          <button type="button" class="lang-opt active" data-lang="en" aria-pressed="true">EN</button>
+          <span class="lang-sep" aria-hidden="true"></span>
+          <button type="button" class="lang-opt" data-lang="zh" aria-pressed="false">中文</button>
+        </div>
+        <a href="#explore" data-i18n="navExplore">Explore</a>
+        <a href="./Nebu-AI/index.html" data-i18n="navNebuAi">Nebu AI</a>
+        <a href="./KeChen/index.html" data-i18n="navAcademy">Academy</a>
+        <a href="./Guanyu/index.html" data-i18n="navAbout">About</a>
+        <a href="#" data-i18n="navGetStarted">Get Started</a>
+      </nav>
+    </header>
+
+    <main class="page">
+      <section class="hero reveal">
+        <div class="hero-copy">
+          <span class="eyebrow" data-i18n="heroEyebrow">Nebu Academy</span>
+          <h1><span data-i18n="heroTitle1">Your Learning Journey</span> <span data-i18n="heroTitle2">Starts Here</span></h1>
+          <p data-i18n="heroDesc">Project-based courses that turn ideas into real-world skills through robotics, AI, design, and hands-on making.</p>
+          <div class="hero-stats">
+            <div><strong>50+</strong><span data-i18n="stat1">Courses</span></div>
+            <div><strong>5</strong><span data-i18n="stat2">Learning Levels</span></div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-card">
+            <div class="hero-card-glow"></div>
+            <div class="hero-card-ui">
+              <div class="ui-panel"></div>
+              <div class="ui-panel"></div>
+              <div class="ui-panel"></div>
+            </div>
+            <div class="hero-illustration">Nebu Bot</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-grid">
+        <aside class="sidebar reveal">
+          <div class="side-block">
+            <h3 data-i18n="browse">Browse Courses</h3>
+            <a class="side-link active" href="#" data-i18n="all">All Courses</a>
+            <a class="side-link" href="#" data-i18n="begin">Beginner</a>
+            <a class="side-link" href="#" data-i18n="inter">Intermediate</a>
+            <a class="side-link" href="#" data-i18n="adv">Advanced</a>
+            <a class="side-link" href="#" data-i18n="expert">Expert</a>
+          </div>
+          <div class="side-block">
+            <h3 data-i18n="cat">Categories</h3>
+            <a class="side-link" href="#" data-i18n="e1">Electronics</a>
+            <a class="side-link" href="#" data-i18n="e2">Arduino</a>
+            <a class="side-link" href="#" data-i18n="e3">Robotics</a>
+            <a class="side-link" href="#" data-i18n="e4">AI & Programming</a>
+            <a class="side-link" href="#" data-i18n="e5">Space & Exploration</a>
+            <a class="side-link" href="#" data-i18n="e6">Creative Design</a>
+          </div>
+          <div class="side-block">
+            <h3 data-i18n="age">Age Group</h3>
+            <a class="side-link" href="#" data-i18n="a1">8-10 Years</a>
+            <a class="side-link" href="#" data-i18n="a2">11-14 Years</a>
+            <a class="side-link" href="#" data-i18n="a3">15+ Years</a>
+          </div>
+          <div class="promo-card">
+            <div class="promo-badge" data-i18n="promoBadge">Nebu AI</div>
+            <h4 data-i18n="promoTitle">Let Nebu AI Guide You</h4>
+            <p data-i18n="promoDesc">Get personalized recommendations and instant help.</p>
+            <a href="../Nebu-AI/index.html" class="promo-btn" data-i18n="promoBtn">Ask Nebu AI →</a>
+          </div>
+        </aside>
+
+        <section class="catalog">
+          <div class="catalog-head reveal">
+            <h2 data-i18n="catalogTitle">All Courses</h2>
+            <div class="catalog-tools">
+              <input type="search" placeholder="Search courses..." aria-label="Search courses" data-i18n-placeholder="search" />
+              <button type="button" data-i18n="sort">Sort by: Popular</button>
+            </div>
+          </div>
+
+          <div class="course-grid">
+            <article class="course-card reveal-child" style="--delay: 0ms">
+              <div class="thumb thumb-purple"><span data-i18n="begin">Beginner</span></div>
+              <div class="course-body">
+                <h3 data-i18n="c1">Light Up Your Planet</h3>
+                <p data-i18n="c1d">Learn basic circuitry by building a glowing night-light.</p>
+                <div class="meta"><span>8-10 yrs</span><span>45 min</span><span>8%</span></div>
+              </div>
+            </article>
+            <article class="course-card reveal-child" style="--delay: 80ms">
+              <div class="thumb thumb-dark"><span data-i18n="begin">Beginner</span></div>
+              <div class="course-body">
+                <h3 data-i18n="c2">Hello Arduino</h3>
+                <p data-i18n="c2d">Get started with Arduino UNO and simple programming.</p>
+                <div class="meta"><span>9-12 yrs</span><span>60 min</span><span>70%</span></div>
+              </div>
+            </article>
+            <article class="course-card reveal-child" style="--delay: 160ms">
+              <div class="thumb thumb-vehicle"><span data-i18n="begin">Beginner</span></div>
+              <div class="course-body">
+                <h3 data-i18n="c3">Smart Obstacle Car</h3>
+                <p data-i18n="c3d">Build a smart car that avoids obstacles with sensors.</p>
+                <div class="meta"><span>10-13 yrs</span><span>90 min</span><span>85%</span></div>
+              </div>
+            </article>
+            <article class="course-card reveal-child" style="--delay: 240ms">
+              <div class="thumb thumb-green"><span data-i18n="adv">Advanced</span></div>
+              <div class="course-body">
+                <h3 data-i18n="c4">Smart Plant Guardian</h3>
+                <p data-i18n="c4d">Use sensors to monitor a miniature plant environment.</p>
+                <div class="meta"><span>14+ yrs</span><span>80 min</span><span>65%</span></div>
+              </div>
+            </article>
+            <article class="course-card reveal-child" style="--delay: 320ms">
+              <div class="thumb thumb-silver"><span data-i18n="inter">Intermediate</span></div>
+              <div class="course-body">
+                <h3 data-i18n="c5">Weather Station</h3>
+                <p data-i18n="c5d">Collect and visualise data from temperature and humidity sensors.</p>
+                <div class="meta"><span>11-14 yrs</span><span>75 min</span><span>58%</span></div>
+              </div>
+            </article>
+            <article class="course-card reveal-child" style="--delay: 400ms">
+              <div class="thumb thumb-cube"><span data-i18n="inter">Intermediate</span></div>
+              <div class="course-body">
+                <h3 data-i18n="c6">LED Cube Display</h3>
+                <p data-i18n="c6d">Create your own 3D LED cube with stunning animations.</p>
+                <div class="meta"><span>12+ yrs</span><span>120 min</span><span>45%</span></div>
+              </div>
+            </article>
+          </div>
+
+          <div class="more-link reveal">
+            <a href="#" data-i18n="more">View More Courses →</a>
+          </div>
+
+          <div class="bottom-grid">
+            <section class="learning-path reveal">
+              <h3 data-i18n="pathTitle">Learning Path</h3>
+              <div class="path-row">
+                <div><span>Explorer</span><small>Discover basics</small></div>
+                <div><span>Builder</span><small>Hands-on tasks</small></div>
+                <div><span>Inventor</span><small>Create projects</small></div>
+                <div><span>Creator</span><small>Design systems</small></div>
+                <div><span>Space Maker</span><small>Advanced builds</small></div>
+              </div>
+              <a class="path-btn" href="#" data-i18n="pathBtn">Explore Learning Path</a>
+            </section>
+
+            <section class="assistant reveal">
+              <div class="assistant-head">
+                <h3 data-i18n="aiTitle">Your AI Learning Companion</h3>
+              </div>
+              <div class="assistant-chat">
+                <div class="chat-line bot"><span class="bot-mark">N</span><p>Hi, I’m Nebu. What would you like to learn today?</p></div>
+                <div class="chat-line user"><p>Help me build a robot car.</p></div>
+                <div class="chat-line bot"><span class="bot-mark">N</span><p>Great choice! Start with motors, a controller, and obstacle detection.</p></div>
+              </div>
+              <div class="assistant-input" data-i18n="aiInput">Ask Nebu anything… <span>＋</span></div>
+            </section>
+          </div>
+        </section>
+      </section>
+
+      <section class="features reveal">
+        <div><strong data-i18n="feature1">Project-Based</strong><span data-i18n="feature1d">Learn by doing real-world projects.</span></div>
+        <div><strong data-i18n="feature2">AI-Powered</strong><span data-i18n="feature2d">Get help from Nebu AI anytime.</span></div>
+        <div><strong data-i18n="feature3">Progress Tracking</strong><span data-i18n="feature3d">Track your growth and milestones.</span></div>
+        <div><strong data-i18n="feature4">Certificates</strong><span data-i18n="feature4d">Earn certificates for completed courses.</span></div>
+        <div><strong data-i18n="feature5">Community</strong><span data-i18n="feature5d">Share, collaborate, and get inspired.</span></div>
+      </section>
+    </main>
+  </body>
+</html>

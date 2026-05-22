@@ -1,0 +1,14 @@
+{
+  "name": "nebu-craft",
+  "version": "1.0.0",
+  "description": "NebuCraft - AI × Space × Maker Education 品牌官网",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "npx live-server --port=3000"
+  },
+  "keywords": ["education", "STEM", "AI", "space", "maker", "website"],
+  "author": "",
+  "license": "MIT",
+  "type": "commonjs"
+}

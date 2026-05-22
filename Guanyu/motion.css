@@ -1,0 +1,3 @@
+.reveal, .reveal-child { animation: fadeUp .8s cubic-bezier(.22,1,.36,1) both; }
+.reveal-child { animation-delay: var(--delay); }
+@keyframes fadeUp { from { opacity:0; transform: translateY(18px); filter: blur(6px); } to { opacity:1; transform:none; filter:none; } }

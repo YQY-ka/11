@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nebu AI — Smart Workspace</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./style.css" />
+    <script defer src="./i18n.js"></script>
+  </head>
+  <body>
+    <div class="ambient" aria-hidden="true">
+      <div class="ambient-grid"></div>
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+    </div>
+
+    <header class="header">
+      <div class="header-inner">
+        <a href="../首页.html" class="logo">
+          <svg class="logo-icon" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+            <rect width="36" height="36" rx="10" fill="#6f4ef6" />
+            <circle cx="14" cy="16" r="3" fill="white" />
+            <circle cx="22" cy="16" r="3" fill="white" />
+            <path d="M12 22c2 4 10 4 12 0" stroke="white" stroke-width="2" stroke-linecap="round" />
+            <path d="M18 8l2 4h-4l2-4z" fill="#c4b5fd" />
+          </svg>
+          NebuCraft
+        </a>
+
+        <nav class="nav">
+          <a href="../首页.html#explore" data-i18n="navExplore">Explore</a>
+          <a href="./index.html" data-i18n="navNebuAi">Nebu AI</a>
+          <a href="../KeChen/index.html" class="active" data-i18n="navAcademy">Academy</a>
+          <a href="../Guanyu/index.html" data-i18n="navAbout">About</a>
+        </nav>
+
+        <div class="header-actions">
+          <div class="lang-switch" id="langSwitch" role="group" data-i18n-aria="langSwitch">
+            <button type="button" class="lang-opt active" data-lang="en" aria-pressed="true">EN</button>
+            <span class="lang-sep" aria-hidden="true"></span>
+            <button type="button" class="lang-opt" data-lang="zh" aria-pressed="false">中文</button>
+          </div>
+          <a href="../首页.html#explore" class="btn-primary" data-i18n="navGetStarted">Get Started</a>
+        </div>
+
+        <button type="button" class="menu-btn" id="menuBtn" data-i18n-aria="menu">
+          <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+
+      <nav class="mobile-nav" id="mobileNav">
+        <div class="lang-switch lang-switch--mobile" role="group" data-i18n-aria="langSwitch">
+          <button type="button" class="lang-opt active" data-lang="en" aria-pressed="true">EN</button>
+          <span class="lang-sep" aria-hidden="true"></span>
+          <button type="button" class="lang-opt" data-lang="zh" aria-pressed="false">中文</button>
+        </div>
+        <a href="../首页.html#explore" data-i18n="navExplore">Explore</a>
+        <a href="./index.html" data-i18n="navNebuAi">Nebu AI</a>
+        <a href="../academy.html" data-i18n="navAcademy">Academy</a>
+        <a href="../about.html" data-i18n="navAbout">About</a>
+        <a href="../首页.html#explore" data-i18n="navGetStarted">Get Started</a>
+      </nav>
+    </header>
+
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="sidebar-intro">
+          <h2 data-i18n="sidebarTitle">Meet Nebu AI</h2>
+          <h3 data-i18n="sidebarSubtitle">Ask. Build. Learn.</h3>
+          <p data-i18n="sidebarDesc">
+            A clean assistant workspace for young makers, combining coding help, circuit guidance,
+            and project feedback in one focused interface.
+          </p>
+        </div>
+
+        <button class="new-chat" type="button" data-i18n="newChat">＋ New Chat</button>
+
+        <nav class="sidebar-nav">
+          <a class="active" href="#" data-i18n="side1">Nebu Design</a>
+          <a href="#" data-i18n="side2">Code Helper</a>
+          <a href="#" data-i18n="side3">Wiring Guide</a>
+          <a href="#" data-i18n="side4">Project Ideas</a>
+        </nav>
+
+        <div class="robot-card">
+          <img src="../images/nebu-robot.png" alt="Nebu AI robot mascot" />
+        </div>
+
+        <div class="upgrade-card">
+          <div>
+            <strong data-i18n="upgradeTitle">Upgrade available</strong>
+            <p data-i18n="upgradeDesc">Unlock advanced AI workflows</p>
+          </div>
+          <span>→</span>
+        </div>
+      </aside>
+
+      <main class="workspace">
+        <section class="content-grid">
+          <div class="chat-panel reveal">
+            <div class="chat-thread">
+              <div class="message bot">
+                <div class="bot-avatar">N</div>
+                <div class="response-card">
+                  <p data-i18n="q1">How can I help you build today?</p>
+                  <div class="solution-box">
+                    <h4 data-i18n="suggTitle">Starter suggestions</h4>
+                    <ul>
+                      <li><span data-i18n="s1">Generate code</span><em data-i18n="s1d">Explain Arduino or Python step by step.</em></li>
+                      <li><span data-i18n="s2">Draw a circuit</span><em data-i18n="s2d">Show wiring with clear component mapping.</em></li>
+                      <li><span data-i18n="s3">Plan a project</span><em data-i18n="s3d">Turn an idea into a simple build checklist.</em></li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="time">10:24</div>
+              </div>
+
+              <div class="message user compact">
+                <div class="avatar"></div>
+                <div class="bubble">Help me make a smart plant monitor.</div>
+                <div class="time">10:25</div>
+              </div>
+
+              <div class="message bot">
+                <div class="bot-avatar">N</div>
+                <div class="response-card">
+                  <p data-i18n="replyTitle">Great idea. Let's break it into 3 parts.</p>
+                  <div class="solution-box">
+                    <h4 data-i18n="flowTitle">Project flow</h4>
+                    <ul>
+                      <li><span data-i18n="f1">1. Sensors</span><em data-i18n="f1d">Use moisture, light, and temperature inputs.</em></li>
+                      <li><span data-i18n="f2">2. Logic</span><em data-i18n="f2d">Trigger alerts when the soil gets too dry.</em></li>
+                      <li><span data-i18n="f3">3. Output</span><em data-i18n="f3d">Show status on screen or LED indicators.</em></li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="time">10:26</div>
+              </div>
+            </div>
+
+            <div class="suggestions">
+              <button type="button" data-i18n="c1">Write code</button>
+              <button type="button" data-i18n="c2">Explain wiring</button>
+              <button type="button" data-i18n="c3">Suggest parts</button>
+              <button type="button" data-i18n="c4">Summarize concept</button>
+            </div>
+
+            <div class="composer">
+              <input type="text" value="Ask Nebu anything..." aria-label="Ask Nebu anything" data-i18n-placeholder="input" />
+              <div class="composer-actions">
+                <button type="button">＋</button>
+                <button type="button">◎</button>
+              </div>
+              <button class="send-btn" type="button">→</button>
+            </div>
+          </div>
+
+          <aside class="inspector reveal">
+            <div class="panel-tabs">
+              <button class="panel-tab active" type="button" data-i18n="panel1">UI</button>
+              <button class="panel-tab" type="button" data-i18n="panel2">Circuit</button>
+              <button class="panel-tab" type="button" data-i18n="panel3">Code</button>
+            </div>
+
+            <div class="card">
+              <div class="card-head">
+                <strong data-i18n="card1">Nebu AI Workspace</strong>
+                <span data-i18n="card1s">Responsive preview</span>
+              </div>
+              <div class="diagram">
+                <div class="board board-a"></div>
+                <div class="board board-b"></div>
+                <div class="board board-c"></div>
+                <div class="wire wire-1"></div>
+                <div class="wire wire-2"></div>
+                <div class="wire wire-3"></div>
+              </div>
+            </div>
+
+            <div class="card code-card">
+              <div class="card-head">
+                <strong data-i18n="codeTitle">Assistant output</strong>
+                <span data-i18n="codeS">Live code</span>
+              </div>
+              <pre>if moisture &lt; 35:
+    notify("Water the plant")
+else:
+    display("Soil is healthy")</pre>
+            </div>
+
+            <div class="card">
+              <div class="card-head">
+                <strong data-i18n="partTitle">Parts list</strong>
+                <span data-i18n="partS">3 items</span>
+              </div>
+              <div class="parts-grid">
+                <div class="part">
+                  <div class="thumb uno"></div>
+                  <span data-i18n="p1">Controller</span>
+                </div>
+                <div class="part">
+                  <div class="thumb sensor"></div>
+                  <span data-i18n="p2">Sensor</span>
+                </div>
+                <div class="part">
+                  <div class="thumb rgb"></div>
+                  <span data-i18n="p3">Indicator</span>
+                </div>
+                <div class="part">
+                  <div class="thumb battery"></div>
+                  <span data-i18n="p4">Power</span>
+                </div>
+              </div>
+            </div>
+          </aside>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>

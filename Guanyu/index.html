@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About NebuCraft</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="stylesheet" href="./motion.css" />
+    <script defer src="./i18n.js"></script>
+  </head>
+  <body>
+    <div class="ambient" aria-hidden="true">
+      <div class="orb orb-a"></div>
+      <div class="orb orb-b"></div>
+    </div>
+
+    <header class="header">
+      <div class="header-inner">
+        <a href="../首页.html" class="logo">
+          <svg class="logo-icon" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+            <rect width="36" height="36" rx="10" fill="#6f4ef6" />
+            <circle cx="14" cy="16" r="3" fill="white" />
+            <circle cx="22" cy="16" r="3" fill="white" />
+            <path d="M12 22c2 4 10 4 12 0" stroke="white" stroke-width="2" stroke-linecap="round" />
+            <path d="M18 8l2 4h-4l2-4z" fill="#c4b5fd" />
+          </svg>
+          NebuCraft
+        </a>
+
+        <nav class="nav">
+          <a href="../首页.html#explore" data-i18n="navExplore">Explore</a>
+          <a href="../Nebu-AI/index.html" data-i18n="navNebuAi">Nebu AI</a>
+          <a href="../KeChen/index.html" data-i18n="navAcademy">Academy</a>
+          <a href="./index.html" class="active" data-i18n="navAbout">About</a>
+        </nav>
+
+        <div class="header-actions">
+          <div class="lang-switch" id="langSwitch" role="group" data-i18n-aria="langSwitch">
+            <button type="button" class="lang-opt active" data-lang="en" aria-pressed="true">EN</button>
+            <span class="lang-sep" aria-hidden="true"></span>
+            <button type="button" class="lang-opt" data-lang="zh" aria-pressed="false">中文</button>
+          </div>
+          <a href="../首页.html" class="btn-primary" data-i18n="navGetStarted">Get Started</a>
+        </div>
+
+        <button type="button" class="menu-btn" id="menuBtn" data-i18n-aria="menu">
+          <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+
+      <nav class="mobile-nav" id="mobileNav">
+        <div class="lang-switch lang-switch--mobile" role="group" data-i18n-aria="langSwitch">
+          <button type="button" class="lang-opt active" data-lang="en" aria-pressed="true">EN</button>
+          <span class="lang-sep" aria-hidden="true"></span>
+          <button type="button" class="lang-opt" data-lang="zh" aria-pressed="false">中文</button>
+        </div>
+        <a href="../首页.html#explore" data-i18n="navExplore">Explore</a>
+        <a href="../Nebu-AI/index.html" data-i18n="navNebuAi">Nebu AI</a>
+        <a href="../KeChen/index.html" data-i18n="navAcademy">Academy</a>
+        <a href="./index.html" class="active" data-i18n="navAbout">About</a>
+        <a href="../首页.html" data-i18n="navGetStarted">Get Started</a>
+      </nav>
+    </header>
+
+    <main class="page">
+      <section class="hero reveal">
+        <div class="hero-copy">
+          <p class="eyebrow" data-i18n="heroEyebrow">About NebuCraft</p>
+          <h1 data-i18n-html="heroTitle">We exist to <span>inspire</span> the next generation of creators.</h1>
+          <p data-i18n="heroDesc">
+            NebuCraft is an AI + STEM creative education platform that empowers young minds to imagine,
+            build, and shape the future.
+          </p>
+          <div class="hero-actions">
+            <a class="btn-primary" href="#story" data-i18n="heroCta">Watch Our Story</a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal-child" style="--delay: .12s;">
+          <div class="hero-image hero-image-main">
+            <div class="hero-image-overlay"></div>
+            <div class="hero-image-caption" data-i18n="heroCaption">Creators + AI + Future Learning</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="story-grid">
+        <article class="story-card reveal-child" style="--delay: .06s;">
+          <div class="story-media media-one"></div>
+          <div class="story-body">
+            <h3 data-i18n="story1Title">Technology is everywhere</h3>
+            <p data-i18n="story1Desc">We help learners understand the systems behind the tools that shape their world.</p>
+          </div>
+        </article>
+        <article class="story-card reveal-child" style="--delay: .12s;">
+          <div class="story-media media-two"></div>
+          <div class="story-body">
+            <h3 data-i18n="story2Title">Imagination has no limits</h3>
+            <p data-i18n="story2Desc">Every idea deserves a path from concept to prototype, with support at each step.</p>
+          </div>
+        </article>
+        <article class="story-card reveal-child" style="--delay: .18s;">
+          <div class="story-media media-three"></div>
+          <div class="story-body">
+            <h3 data-i18n="story3Title">The future needs creators</h3>
+            <p data-i18n="story3Desc">We give young builders the confidence and tools to shape what comes next.</p>
+          </div>
+        </article>
+      </section>
+
+      <section class="beliefs reveal">
+        <p class="section-kicker" data-i18n="beliefsKicker">Our Core Beliefs</p>
+        <h2 data-i18n="beliefsTitle">What We Believe</h2>
+        <div class="belief-grid">
+          <article class="belief-card reveal-child" style="--delay: .06s;">
+            <span class="belief-index">01</span>
+            <h3 data-i18n="belief1Title">Creation over memorization</h3>
+            <p data-i18n="belief1Desc">We learn best by building real projects, solving real problems, and reflecting on the process.</p>
+          </article>
+          <article class="belief-card reveal-child" style="--delay: .12s;">
+            <span class="belief-index">02</span>
+            <h3 data-i18n="belief2Title">AI as a creative partner</h3>
+            <p data-i18n="belief2Desc">AI should amplify human curiosity, help unblock ideas, and make learning more personal.</p>
+          </article>
+          <article class="belief-card reveal-child" style="--delay: .18s;">
+            <span class="belief-index">03</span>
+            <h3 data-i18n="belief3Title">STEM with imagination</h3>
+            <p data-i18n="belief3Desc">We combine science, engineering, and art to unlock meaningful possibilities.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="vision reveal">
+        <div class="vision-copy">
+          <p class="section-kicker" data-i18n="visionKicker">The Future We Imagine</p>
+          <h2 data-i18n="visionTitle">A world where every child can bring their ideas to life.</h2>
+          <ul>
+            <li data-i18n="vision1">Accessible tools for all</li>
+            <li data-i18n="vision2">Global learning community</li>
+            <li data-i18n="vision3">Empowering young innovators</li>
+          </ul>
+          <a class="btn-outline" href="#studio" data-i18n="visionCta">Explore Our Vision</a>
+        </div>
+        <div class="vision-image reveal-child" style="--delay: .08s;"></div>
+      </section>
+
+      <section class="studio reveal" id="studio">
+        <div class="studio-head">
+          <div>
+            <p class="section-kicker" data-i18n="studioKicker">Inside Our Studio</p>
+            <h2 data-i18n="studioTitle">Where ideas become prototypes</h2>
+          </div>
+          <a class="btn-outline" href="#team" data-i18n="studioCta">Meet the Team</a>
+        </div>
+        <div class="studio-grid">
+          <div class="studio-item lab">Prototype Lab</div>
+          <div class="studio-item research">AI Research</div>
+          <div class="studio-item design">3D &amp; Design</div>
+          <div class="studio-item maker">Maker Space</div>
+        </div>
+      </section>
+
+      <section class="team reveal" id="team">
+        <p class="section-kicker">Meet The Team</p>
+        <h2>The people shaping NebuCraft</h2>
+        <div class="team-grid">
+          <article class="person"><div class="avatar"></div><h3>Luna Zhang</h3><p>Founder &amp; CEO</p></article>
+          <article class="person"><div class="avatar"></div><h3>Mark Chen</h3><p>Chief Product Officer</p></article>
+          <article class="person"><div class="avatar"></div><h3>Emily Lin</h3><p>Head of Curriculum</p></article>
+          <article class="person"><div class="avatar"></div><h3>David Wang</h3><p>AI Lead</p></article>
+          <article class="person"><div class="avatar"></div><h3>Sophia Zhao</h3><p>Design Lead</p></article>
+          <article class="person"><div class="avatar"></div><h3>Alex Liu</h3><p>Hardware Lead</p></article>
+        </div>
+      </section>
+
+      <section class="community reveal">
+        <div class="community-copy">
+          <p class="section-kicker">Join Our Mission</p>
+          <h2>Together, we can inspire more young creators.</h2>
+          <a class="btn-primary" href="../首页.html">Join the Community</a>
+        </div>
+        <div class="metrics">
+          <div><strong>120K+</strong><span>Young Creators</span></div>
+          <div><strong>50+</strong><span>Countries</span></div>
+          <div><strong>500+</strong><span>Schools &amp; Partners</span></div>
+          <div><strong>1M+</strong><span>Projects Created</span></div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
